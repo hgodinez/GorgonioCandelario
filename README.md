@@ -113,6 +113,8 @@ El sitio sale en dos lugares, los dos desde la rama `ccr-0e01a9f0-ekq4s5`; cada 
 
 `og:url`, `og:image` y `canonical` apuntan a `gorgoniocandelario.com` en `index.html` y `galeria.html`.
 
+Para los buscadores: `robots.txt` deja leer todo el sitio y dice dónde está `sitemap.xml`, que lista las dos páginas públicas (la principal y la galería) con la misma dirección que su `canonical`. La encuesta no va en el sitemap. Al agregar una página pública, hay que ponerla en `sitemap.xml` y en la lista de `cp` de `netlify.toml`; cuando una página cambia mucho, se actualiza su `<lastmod>`.
+
 ## Pendiente antes de publicar
 
 Hay que confirmarlo con don Gorgonio o con su familia.

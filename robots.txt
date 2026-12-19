@@ -1,0 +1,5 @@
+# Los buscadores pueden leer todo el sitio.
+User-agent: *
+Disallow:
+
+Sitemap: https://gorgoniocandelario.com/sitemap.xml
